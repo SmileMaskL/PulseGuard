@@ -37,4 +37,10 @@ python pulseguard.py activate <라이선스키>
 
 ## 웹 소개 페이지
 
-https://smilemaskl.github.io/pulseguard/
+https://smilemaskl.github.io/PulseGuard/
+
+---
+<!-- cross-links -->
+**👉 바로 사용하기: https://smilemaskl.github.io/PulseGuard/**
+
+같은 운영자의 다른 무료 도구: [연봉 실수령액·퇴직금 계산기](https://smilemaskl.github.io/) · [정부지원금 마감임박 모음(지원금헌터)](https://smilemaskl.github.io/benefit-hunter/) · [응급의료 QR카드](https://smilemaskl.github.io/emergency-qr/) · [PixelBatch 사진 일괄 줄이기](https://smilemaskl.github.io/pixelbatch/)
