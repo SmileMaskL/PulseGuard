@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C드라이브 용량 부족 해결: 안전하게 공간 확보하는 순서 7단계</title>
+<meta name="description" content="C드라이브가 빨간색으로 꽉 찼을 때 Windows 기본 기능만으로 안전하게 공간을 확보하는 순서. 임시 파일, 디스크 정리, 큰 파일 찾기, 앱 정리, 최대 절전 파일까지 지워도 되는 것과 절대 지우면 안 되는 것을 정리했습니다.">
+<link rel="canonical" href="https://smilemaskl.github.io/PulseGuard/c-drive-full.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="C드라이브 용량 부족 해결: 안전하게 공간 확보하는 순서 7단계">
+<meta property="og:description" content="C드라이브가 빨간색으로 꽉 찼을 때 Windows 기본 기능만으로 안전하게 공간을 확보하는 순서. 임시 파일, 디스크 정리, 큰 파일 찾기, 앱 정리, 최대 절전 파일까지 지워도 되는 것과 절대 지우면 안 되는 것을 정리했습니다.">
+<meta property="og:url" content="https://smilemaskl.github.io/PulseGuard/c-drive-full.html">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "C드라이브 용량 부족 해결: 안전하게 공간 확보하는 순서 7단계",
+  "description": "C드라이브가 빨간색으로 꽉 찼을 때 Windows 기본 기능만으로 안전하게 공간을 확보하는 순서. 임시 파일, 디스크 정리, 큰 파일 찾기, 앱 정리, 최대 절전 파일까지 지워도 되는 것과 절대 지우면 안 되는 것을 정리했습니다.",
+  "inLanguage": "ko",
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
+  "author": {
+    "@type": "Person",
+    "name": "SmileMaskL",
+    "url": "https://smilemaskl.github.io/about.html"
+  },
+  "mainEntityOfPage": "https://smilemaskl.github.io/PulseGuard/c-drive-full.html"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ELDPN4N098"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-ELDPN4N098');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4674765308814336" crossorigin="anonymous"></script>
+<style>
+body{margin:0;background:#0f172a;color:#eef2ff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;line-height:1.8}
+main{max-width:720px;margin:0 auto;padding:24px 20px 60px}
+a{color:#3b82f6} h1{font-size:1.6rem;line-height:1.4} h2{font-size:1.2rem;margin-top:2em} h3{font-size:1.05rem}
+.meta{color:#9aa5c7;font-size:.85rem} .box{background:#16213e;border-radius:12px;padding:16px 20px;margin:18px 0}
+.cta{display:inline-block;background:#3b82f6;color:#fff;text-decoration:none;padding:12px 18px;border-radius:10px;font-weight:600}
+code{background:#16213e;padding:2px 6px;border-radius:4px} footer{text-align:center;font-size:.8rem;color:#9aa5c7;padding:20px}
+</style>
+</head>
+<body>
+<main>
+<p class="meta"><a href="./">← PulseGuard 홈</a></p>
+<article>
+<h1>C드라이브 용량 부족 해결: 안전하게 공간 확보하는 순서 7단계</h1>
+<p class="meta">작성 2026-12-10 · SmileMaskL</p>
+<div class="box"><strong>한눈에 보기</strong>
+<ul>
+<li>C드라이브는 전체 용량의 <strong>10~15% 이상</strong> 비워 두는 것이 안전합니다. 그보다 적으면 업데이트 실패, 프로그램 멈춤, 극심한 느려짐이 생깁니다.</li>
+<li>가장 안전한 순서는 <strong>휴지통 → 임시 파일 → 디스크 정리(시스템 파일) → 다운로드·바탕화면 큰 파일 → 안 쓰는 앱 삭제</strong>입니다.</li>
+<li><code>Windows</code>, <code>WinSxS</code>, <code>Program Files</code> 폴더 안의 파일을 직접 지우면 안 됩니다.</li>
+</ul></div>
+
+<p>탐색기에서 C드라이브 막대가 빨간색으로 바뀌었다면 이미 여유 공간이 10% 아래로 떨어졌다는 뜻입니다. 오래된 노트북은 SSD 용량이 128GB·256GB로 작은 경우가 많아 Windows 업데이트 몇 번만으로도 금방 가득 찹니다. 아래 순서는 Windows 10·11에 기본으로 들어 있는 기능만 쓰며, 앞 단계일수록 안전하고 효과가 큽니다.</p>
+
+<h2>1단계. 휴지통 비우기</h2>
+<p>지운 파일은 휴지통에 남아 있는 동안 계속 C드라이브 공간을 차지합니다. 바탕화면의 휴지통을 열어 복구할 파일이 없는지 확인한 뒤 <strong>휴지통 비우기</strong>를 누르세요. 휴지통을 비우면 되살릴 수 없으니 확인은 꼭 먼저 하세요.</p>
+
+<h2>2단계. 임시 파일 지우기(저장소 설정)</h2>
+<ol>
+<li><strong>설정 → 시스템 → 저장소</strong>로 들어갑니다.</li>
+<li><strong>임시 파일</strong>을 누르면 항목별 용량이 나옵니다.</li>
+<li>"Windows 업데이트 정리", "임시 파일", "썸네일", "배달 최적화 파일" 등을 체크하고 <strong>파일 제거</strong>를 누릅니다.</li>
+</ol>
+<p>목록에 <strong>"다운로드" 폴더</strong>가 함께 나오는데, 여기에 체크하면 다운로드 폴더 전체가 지워집니다. 필요한 파일이 있다면 체크하지 마세요.</p>
+<p>같은 화면의 <strong>저장소 센스</strong>를 켜 두면 임시 파일과 오래된 휴지통 파일을 Windows가 주기적으로 알아서 정리합니다.</p>
+
+<h2>3단계. 디스크 정리 → 시스템 파일 정리</h2>
+<p>시작 메뉴에서 "디스크 정리"를 검색해 실행하고 C드라이브를 고른 뒤 <strong>시스템 파일 정리</strong>를 누르세요. 큰 업데이트 뒤에 남은 "이전 Windows 설치"나 업데이트 백업 파일이 수 GB씩 나오는 경우가 있습니다. 이전 Windows 설치 파일을 지우면 이전 버전으로 되돌리기는 할 수 없게 되니, 업데이트 후 문제없이 며칠 써 본 뒤에 지우는 것이 좋습니다.</p>
+
+<h2>4단계. 큰 파일 찾아 옮기기</h2>
+<p>공간을 가장 많이 차지하는 것은 대개 <strong>동영상, 설치 파일(.exe·.msi), 압축 파일, 휴대폰 백업</strong>입니다.</p>
+<ul>
+<li>파일 탐색기에서 <strong>다운로드</strong>와 <strong>바탕화면</strong>, <strong>동영상</strong> 폴더를 열고 보기 방식을 "자세히"로 바꾼 뒤 <strong>크기</strong> 열을 눌러 큰 순서로 정렬합니다.</li>
+<li>설치가 끝난 프로그램의 설치 파일은 지워도 됩니다.</li>
+<li>보관해야 하는 사진·동영상은 외장 저장장치나 클라우드로 옮기세요. 사진은 용량을 줄여 보관하는 것도 방법입니다(<a href="https://smilemaskl.github.io/pixelbatch/reduce-photo-size.html">사진 용량 한 번에 줄이는 법</a>).</li>
+</ul>
+
+<h2>5단계. 안 쓰는 프로그램 삭제</h2>
+<p><strong>설정 → 앱 → 설치된 앱</strong>(Windows 10은 "앱 및 기능")에서 정렬 기준을 <strong>크기</strong>로 바꾸면 용량이 큰 프로그램부터 보입니다. 오래 안 한 게임, 체험판 프로그램, 같은 기능의 프로그램이 두 개 이상 깔린 경우를 우선 정리하세요. 이름만 보고 무엇인지 모르는 항목(드라이버, "Microsoft Visual C++ 재배포 가능 패키지" 등)은 다른 프로그램이 쓰는 경우가 많으니 지우지 마세요.</p>
+
+<h2>6단계. 최대 절전 파일 끄기(데스크탑이라면)</h2>
+<p>Windows는 최대 절전 모드를 위해 C드라이브 맨 위에 <code>hiberfil.sys</code>라는 큰 숨김 파일을 만들어 둡니다. 크기는 보통 메모리 용량의 몇십 % 정도입니다. 최대 절전 모드를 쓰지 않는 데스크탑이라면, 시작 메뉴에서 "명령 프롬프트"를 <strong>관리자 권한으로 실행</strong>해 <code>powercfg /hibernate off</code>를 입력하면 이 파일이 사라집니다. 노트북은 배터리 보호를 위해 최대 절전을 쓰는 경우가 많고, 이 기능을 끄면 "빠른 시작"도 함께 꺼지니 필요한 경우에만 하세요. 다시 켜려면 <code>powercfg /hibernate on</code>을 입력합니다.</p>
+
+<h2>7단계. 클라우드 동기화 폴더 정리</h2>
+<p>OneDrive를 쓴다면 폴더를 오른쪽 클릭해 <strong>"공간 확보"</strong>를 선택하면 파일은 클라우드에 두고 PC에는 바로가기만 남겨 공간을 돌려받을 수 있습니다. 인터넷이 없을 때는 그 파일을 열 수 없다는 점만 기억하세요.</p>
+
+<h2>절대 직접 지우면 안 되는 것</h2>
+<ul>
+<li><code>C:\Windows</code> 폴더, 특히 <code>WinSxS</code> 폴더: 커 보여도 Windows가 쓰는 파일입니다. 정리는 3단계의 디스크 정리로만 하세요.</li>
+<li><code>pagefile.sys</code>(가상 메모리 파일): 메모리가 부족할 때 쓰는 공간이라 지우면 프로그램이 강제 종료될 수 있습니다.</li>
+<li><code>Program Files</code> 안의 폴더: 프로그램은 반드시 5단계의 "설치된 앱"에서 제거하세요.</li>
+<li>"PC 최적화", "레지스트리 청소" 광고 프로그램: 효과는 작고 오히려 문제를 일으키거나 원치 않는 프로그램을 함께 설치하는 경우가 있습니다.</li>
+</ul>
+
+<h2>다시 꽉 차지 않게 하려면</h2>
+<p>디스크는 하루아침이 아니라 업데이트, 다운로드, 캐시가 쌓이며 서서히 찹니다. 저장소 센스를 켜 두고, 한 달에 한 번 다운로드 폴더를 비우는 습관만으로도 대부분 막을 수 있습니다. 공간이 줄어드는 속도를 미리 알고 싶다면 <a href="./">PulseGuard</a>처럼 디스크 사용량을 기록해 두는 가벼운 감시 프로그램을 쓰는 것도 방법입니다.</p>
+
+<p><a class="cta" href="./">PulseGuard 무료로 받기 →</a></p>
+
+</article>
+<div class="box"><strong>같이 보면 좋은 사이트</strong>
+<ul><li><a href="https://smilemaskl.github.io/">연봉·퇴직금·재산세 계산기</a></li>
+<li><a href="https://smilemaskl.github.io/benefit-hunter/">지원금헌터 — 매일 정부지원금 정보</a></li>
+<li><a href="https://smilemaskl.github.io/pixelbatch/">PixelBatch — 사진 여러 장 한번에 편집</a></li>
+<li><a href="https://smilemaskl.github.io/PulseGuard/">PulseGuard — 가벼운 PC 상태 감시 프로그램</a></li></ul></div>
+</main>
+<footer>&copy; 2026 SmileMaskL · <a href="privacy.html">개인정보처리방침</a></footer>
+</body>
+</html>
